@@ -1,4 +1,8 @@
 patch:
+  # remove Control+Shift+grave
+  "switcher/hotkeys":
+    - F4
+    - Control+grave
   # 菜单
   menu:
     page_size: 8  # 候选词个数
